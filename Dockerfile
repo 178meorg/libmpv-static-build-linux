@@ -39,6 +39,7 @@ RUN sed -i \
         libharfbuzz-dev \
         libjpeg-dev \
         liblcms2-dev \
+        liblua5.2-dev \
         libmodplug-dev \
         libopenal-dev \
         libopencore-amrnb-dev \
@@ -98,7 +99,7 @@ RUN set -a \
     && test "$(git -C /build/libmpv/ffmpeg rev-parse HEAD)" = "${MPV_FFMPEG_COMMIT}" \
     && test "$(git -C /build/libmpv/libplacebo rev-parse HEAD)" = "${MPV_LIBPLACEBO_COMMIT}" \
     && test "$(git -C /build/libmpv/libass rev-parse HEAD)" = "${MPV_LIBASS_COMMIT}" \
-    && for feature in ALSA EGL GL PIPEWIRE VAAPI VAAPI_WAYLAND WAYLAND; do \
+    && for feature in ALSA EGL GL LUA PIPEWIRE VAAPI VAAPI_WAYLAND WAYLAND; do \
         grep -Fqx "#define HAVE_${feature} 1" /build/libmpv/mpv/build/config.h; \
     done
 

@@ -67,6 +67,7 @@ configure_mpv_options() {
     cat > mpv_options <<EOF
 -Dprefix=${MPV_INSTALL_PREFIX}
 -Dlibmpv=true
+-Dlua=enabled
 -Dopenal=enabled
 -Djack=disabled
 EOF
