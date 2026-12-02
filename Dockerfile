@@ -25,6 +25,7 @@ RUN sed -i \
         libbluray-dev \
         libbrotli-dev \
         libbs2b-dev \
+        libcurl4-gnutls-dev \
         libdav1d-dev \
         libdisplay-info-dev \
         libdrm-dev \
